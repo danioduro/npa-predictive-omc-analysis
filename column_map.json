@@ -1,0 +1,20 @@
+{
+  "raw": {
+    "OMC Name": "omc",
+    "Region": "region",
+    "Month": "period",
+    "No. of Outlets": "outlets",
+    "Gasoline Volume (L)": "vol_pms",
+    "Diesel Volume (L)": "vol_ago",
+    "LPG Volume (kg)": "vol_lpg",
+    "Avg Pump Price Gasoline (GHS/L)": "avg_pump_price_pms",
+    "Margin %": "margin_pct",
+    "Compliance Incidents": "incidents",
+    "Supplier Credit Days": "supplier_credit_days"
+  },
+  "market": {
+    "Month": "period",
+    "Brent (USD/bbl)": "brent_usd",
+    "USD/GHS": "fx_usd_ghs"
+  }
+}

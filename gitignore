@@ -1,0 +1,15 @@
+# Environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated reports (contain forecasts built from your data)
+outputs/
+
+# YOUR REAL DATA: never commit NPA / OMC data to GitHub
+data/omc_region_month.csv
+data/market_month.csv
+*.xlsx
+!templates/NPA_input_template.xlsx
